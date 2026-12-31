@@ -1,6 +1,6 @@
 cask "adb-anchor" do
-  version "1.1.0"
-  sha256 "92374b9636596c5cd85e1a940c6b5c599a467fc5e6c31133866c222df2024e7d"
+  version "2.0.0"
+  sha256 "dcc88ad20c5267b3d2657633c311683575dde6440ce85dbace23a005f038e36f"
 
   url "https://github.com/LuqmanAsim/adb-anchor/releases/download/v#{version}/ADB-Anchor-macOS.zip",
       verified: "github.com/LuqmanAsim/adb-anchor/"
